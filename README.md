@@ -18,14 +18,14 @@ Authenticated Instagram data extraction and visualization platform for academic 
 
 ## Screenshots
 
-### Overview Page
-![Overview Page](docs/screenshots/overview_page.png)
+### Overview Dashboard
+![Overview](docs/screenshots/overview.png)
+
+### Profiles List
+![Profiles](docs/screenshots/profiles.png)
 
 ### Profile Detail with Post Grid
 ![Profile Detail](docs/screenshots/profile_detail.png)
-
-### Profiles List Page
-![Profiles List](docs/screenshots/profiles_list.png)
 
 ## Installation
 
